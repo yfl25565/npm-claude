@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>南院夜遊記：找回消失的三筆</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div id="stars"></div>
+    <div id="place">南院夜遊記</div>
+    <div id="strokes"></div>
+    <button class="topbtn" id="passBtn" type="button" aria-label="夜遊護照" title="夜遊護照">📖</button>
+    <button class="topbtn" id="muteBtn" type="button" aria-label="音樂開關" title="音樂開關">🔇</button>
+  </header>
+
+  <main id="stage">
+    <div id="scene"></div>
+    <div id="tip"></div>
+    <div id="hint"><span class="av" id="hintAv"></span><div class="bubble" id="hintText"></div></div>
+  </main>
+
+  <section id="dlg" aria-live="polite">
+    <div id="who" class="hide"><span class="av" id="av"></span><span class="seal" id="nm"></span></div>
+    <p id="line"></p>
+    <div id="choices"></div>
+    <span id="next">▼ 點一下繼續</span>
+  </section>
+
+  <div id="modal"></div>
+  <audio id="bgm" src="assets/bgm.mp3" loop preload="none"></audio>
+</div>
+
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
